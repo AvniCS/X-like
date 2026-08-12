@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  background-color: #15202b;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.feed-container {
+  width: 600px;
+  margin: 40px auto;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.post-card {
+  background-color: #192734;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.post-card h3 {
+  margin: 0;
+}
+
+.post-card p {
+  margin-top: 10px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #1d9bf0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+small {
+  color: #8899a6;
+}
+
+.composer {
+  background-color: #192734;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.composer input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.composer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.composer-footer p {
+  color: #8899a6;
+  margin: 0;
+}
